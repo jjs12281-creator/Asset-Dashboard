@@ -1,70 +1,70 @@
 {
  "updated": "2026-12-23",
- "fx": 1337.45,
+ "fx": 1339.48,
  "items": {
   "000660.KS": {
    "name": "SK하이닉스",
-   "price": 1185000.0,
-   "prev": 1182000.0,
+   "price": 1182000.0,
+   "prev": 1247000.0,
    "cur": "KRW"
   },
   "005930.KS": {
    "name": "삼성전자",
-   "price": 181550.0,
-   "prev": 178900.0,
+   "price": 178900.0,
+   "prev": 185600.0,
    "cur": "KRW"
   },
   "NVDA": {
    "name": "엔비디아",
-   "price": 141.44,
-   "prev": 141.22,
+   "price": 136.1,
+   "prev": 141.44,
    "cur": "USD"
   },
   "TSLA": {
    "name": "테슬라",
-   "price": 391.54,
-   "prev": 393.33,
+   "price": 387.0,
+   "prev": 391.54,
    "cur": "USD"
   },
   "GOOGL": {
    "name": "알파벳 Class A",
-   "price": 290.16,
-   "prev": 282.49,
+   "price": 289.71,
+   "prev": 290.16,
    "cur": "USD"
   },
   "MSFT": {
    "name": "마이크로소프트",
-   "price": 458.76,
-   "prev": 452.15,
+   "price": 458.315,
+   "prev": 458.76,
    "cur": "USD"
   },
   "AMZN": {
    "name": "아마존닷컴",
-   "price": 269.62,
-   "prev": 264.38,
+   "price": 272.46,
+   "prev": 269.62,
    "cur": "USD"
   },
   "BA": {
    "name": "보잉",
-   "price": 161.18,
-   "prev": 156.34,
+   "price": 160.7,
+   "prev": 161.18,
    "cur": "USD"
   },
   "META": {
    "name": "메타",
-   "price": 722.49,
-   "prev": 712.46,
+   "price": 732.56,
+   "prev": 722.49,
    "cur": "USD"
   },
   "ORCL": {
    "name": "오라클",
-   "price": 120.98,
-   "prev": 120.46,
+   "price": 118.27,
+   "prev": 120.98,
    "cur": "USD"
   },
   "KRW-BTC": {
    "name": "비트코인",
-   "price": 63712000.0,
+   "price": 63402000.0,
    "prev": 64795000.0,
    "cur": "KRW"
   }
