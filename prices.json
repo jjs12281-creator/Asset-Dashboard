@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "fx": 1330.96,
+ "fx": 1328.95,
  "items": {
   "000660.KS": {
    "name": "SK하이닉스",
@@ -16,55 +16,55 @@
   },
   "NVDA": {
    "name": "엔비디아",
-   "price": 140.11,
-   "prev": 141.85,
+   "price": 135.1528,
+   "prev": 136.67,
    "cur": "USD"
   },
   "TSLA": {
    "name": "테슬라",
-   "price": 384.24,
-   "prev": 385.83,
+   "price": 386.13,
+   "prev": 387.54,
    "cur": "USD"
   },
   "GOOGL": {
    "name": "알파벳 Class A",
-   "price": 285.55,
-   "prev": 290.16,
+   "price": 279.83,
+   "prev": 282.05,
    "cur": "USD"
   },
   "MSFT": {
    "name": "마이크로소프트",
-   "price": 461.84,
-   "prev": 463.73,
+   "price": 456.88,
+   "prev": 462.17,
    "cur": "USD"
   },
   "AMZN": {
    "name": "아마존닷컴",
-   "price": 273.99,
-   "prev": 274.04,
+   "price": 269.34,
+   "prev": 271.84,
    "cur": "USD"
   },
   "BA": {
    "name": "보잉",
-   "price": 160.87,
-   "prev": 161.74,
+   "price": 159.455,
+   "prev": 160.59,
    "cur": "USD"
   },
   "META": {
    "name": "메타",
-   "price": 722.07,
-   "prev": 729.11,
+   "price": 698.965,
+   "prev": 705.19,
    "cur": "USD"
   },
   "ORCL": {
    "name": "오라클",
-   "price": 115.26,
-   "prev": 117.71,
+   "price": 110.86,
+   "prev": 113.42,
    "cur": "USD"
   },
   "KRW-BTC": {
    "name": "비트코인",
-   "price": 68359000.0,
+   "price": 67549000.0,
    "prev": 67248000.0,
    "cur": "KRW"
   }
